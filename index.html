@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main>
+
+        <div id="Track_List">
+            <h1>Audio Player</h1>
+            <h2>Track List</h2>
+            <div id="Only_Tracks">
+
+            </div>
+        </div>
+
+        <div id="Player">
+            <button id="back_list">Back</button>
+
+            <img id="cover" src="images/cover1.jpg" alt="Обложка">
+
+            <h2 id="track_name"></h2>
+            <p id="track_artist"></p>
+
+            <div class="All_Buttons">
+                <button id="prev_track">Prev</button>
+                <button id="play_track">Play</button>
+                <button id="pause_track">Pause</button>
+                <button id="next_track">Next</button>
+                <button id="download_track">Download</button>
+            </div>
+
+            <div class="volume_wrap">
+                <p>Volume</p>
+                <input type="range" id="volume" min="0" max="1" step="0.1" value="0.5">
+            </div>
+
+            <button id="shuffle_tracks">Shuffle</button>
+        </div>
+
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
